@@ -1,143 +1,118 @@
 <!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Alberto Rodríguez del Pozo</title>
-    <meta name="description" content="Hola, soy Alberto. Tecnología, sistemas y proyectos en AT, Madrid.">
-    <meta name="theme-color" content="#ffffff">
-    <meta name="color-scheme" content="light dark">
-    <link rel="canonical" href="https://alberto.com.es/">
-    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 
-    <meta property="og:type" content="website">
-    <meta property="og:locale" content="es_ES">
-    <meta property="og:site_name" content="alberto.com.es">
-    <meta property="og:url" content="https://alberto.com.es/">
-    <meta property="og:title" content="Alberto Rodríguez del Pozo">
-    <meta property="og:description" content="Hola, soy Alberto. Tecnología, sistemas y proyectos en AT, Madrid.">
-    <meta name="twitter:card" content="summary">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alberto Rodríguez del Pozo</title>
+  <meta name="description"
+    content="Alberto Rodríguez del Pozo. Desde 2019 llevo la parte técnica de una distribuidora de ferretería en Madrid y dirijo sus proyectos de software y sistemas.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://alberto.com.es/">
 
-    <link rel="stylesheet" href="./styles/hack.css?v=0.8.1">
-    <link rel="stylesheet" href="./styles/dark.css?v=0.8.1">
-    <link rel="stylesheet" href="./styles/site.css?v=20261124-2">
-  </head>
-  <body class="hack">
-    <script>
-      (function () {
-        // Igual que la plantilla del blog: clase .dark, barras de desplazamiento
-        // y color de la barra del navegador según el modo del sistema.
-        var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
-        var meta = document.querySelector('meta[name="theme-color"]');
-        function apply() {
-          var dark = !!(mq && mq.matches);
-          document.body.classList.toggle('dark', dark);
-          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
-          if (meta) meta.setAttribute('content', dark ? '#000000' : '#ffffff');
-        }
-        apply();
-        if (mq && mq.addEventListener) mq.addEventListener('change', apply);
-      })();
-    </script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="alberto.com.es">
+  <meta property="og:url" content="https://alberto.com.es/">
+  <meta property="og:title" content="Alberto Rodríguez del Pozo">
+  <meta property="og:description"
+    content="Desde 2019 llevo la parte técnica de una distribuidora de ferretería en Madrid y dirijo sus proyectos de software y sistemas.">
+  <meta name="twitter:card" content="summary">
 
-    <div class="main container">
-      <nav class="site-nav" aria-label="Sitios">
-        <a href="https://alberto.com.es/" aria-current="page">alberto.com.es</a>
-        <span aria-hidden="true">/</span>
-        <a href="https://blog.alberto.com.es/">blog</a>
-      </nav>
+  <link rel="stylesheet" href="./styles/hack.css?v=0.8.1">
+  <link rel="stylesheet" href="./styles/dark.css?v=0.8.1">
+  <link rel="stylesheet" href="./styles/site.css?v=20261124-4">
+</head>
 
-      <h1>Hola, soy Alberto.</h1>
-      <p class="tagline">Encantado :)</p>
+<body class="hack">
+  <script>
+    (function () {
+      var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+      var meta = document.querySelector('meta[name="theme-color"]');
+      function apply() {
+        var dark = !!(mq && mq.matches);
+        document.body.classList.toggle('dark', dark);
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+        if (meta) meta.setAttribute('content', dark ? '#000000' : '#ffffff');
+      }
+      apply();
+      if (mq && mq.addEventListener) mq.addEventListener('change', apply);
+    })();
+  </script>
 
-      <p>
-        Me llamo Alberto Rodríguez del Pozo y desde 2019 llevo la parte
-        técnica de AT, una distribuidora de ferretería y bricolaje de Madrid.
-        Mi trabajo es que la tecnología de la empresa funcione y sirva para
-        algo, y eso me tiene metido en casi todo.
-      </p>
-      <p>
-        Hay días que empiezo montando un servidor y termino sentado con
-        dirección decidiendo qué proyecto va primero.
-      </p>
+  <div class="main container">
+    <nav class="site-nav" aria-label="Sitios">
+      <a href="https://alberto.com.es/" aria-current="page">alberto.com.es</a>
+      <span aria-hidden="true">/</span>
+      <a href="https://blog.alberto.com.es/">blog</a>
+    </nav>
 
-      <h2>Lo que hago</h2>
-      <p>
-        Casi todo empieza hablando con quien va a usar la herramienta. De esa
-        conversación sale el análisis funcional, y de ahí el proyecto.
-      </p>
-      <p>
-        Buena parte de mi tiempo se va en que nuestros sistemas se entiendan
-        entre ellos y con los de proveedores y clientes, para que nadie tenga
-        que pasar datos a mano de una pantalla a otra. Si veo a alguien repetir
-        la misma tarea cada semana, acabo automatizándola.
-      </p>
-      <p>
-        Por debajo de todo eso están los servidores y la seguridad de la
-        empresa.
-      </p>
+    <main>
+      <h1>Alberto Rodríguez del Pozo</h1>
+      <p class="tagline">Todo son datos</p>
+<p>Desde 2019 llevo la parte tecnológica de una distribuidora de ferretería y suministros industriales en Madrid, donde dirijo el equipo de IT y coordino la evolución tecnológica de la empresa.</p>
 
-      <h2>Proyectos</h2>
-      <h3>Digitalizar el almacén</h3>
-      <p>
-        El almacén es el corazón de AT y buena parte de la tecnología acaba
-        allí. Montamos un <code>SGA</code> integrado con nuestro <code>ERP</code>
-        y con el <code>SAP</code> de algún cliente, y hoy pasan por él unas
-        2.000 líneas de pedido al día. A la gente nueva le enseñamos a preparar
-        pedidos en unas horas.
-      </p>
-      <h3>Un catálogo de mil páginas que no caduca</h3>
-      <p>
-        En 2022 los precios de las materias primas cambiaban cada pocas semanas
-        y un catálogo impreso se quedaba viejo enseguida. Le pusimos 2.678
-        códigos <code>QR</code> conectados a nuestras bases de datos. Al
-        escanearlos ves el precio y el stock del momento.
-      </p>
+<p>Creo que una empresa tiene que evolucionar todavía más rápido que su software. Hace falta alguien con una visión clara y completa de cada proyecto, que sepa hacia dónde va y mantenga a los equipos en esa dirección. La tecnología es el medio con el que llegamos a los objetivos del negocio.</p>
 
-      <h2>Lo que pienso</h2>
-      <p>
-        Creo que el dato es tan importante como la mercancía. Un dato mal
-        metido acaba copiado en todos los sistemas que lo usan, y cuando alguien
-        se da cuenta ya ha hecho daño.
-      </p>
-      <blockquote>
-        La IA es como tener cien juniors hasta las trancas de cafeína. Sacan el
-        trabajo rápido, pero tienes que cuidar ese trabajo.
-      </blockquote>
-      <p>
-        Mi tiempo libre lo paso en el monte con la cámara siempre que puedo. El
-        resto del tiempo cacharreo con cosas que probablemente funcionaban bien
-        antes de que yo las tocara.
-      </p>
+<h2>Qué hago</h2>
+
+<p>Mi día a día combina la dirección de equipos y proyectos con el trabajo técnico. Defino prioridades y trabajo con los distintos departamentos de la empresa para entender sus necesidades, mejorar su forma de trabajar y desarrollar las herramientas que necesitan.</p>
+
+<p>Todo lo que dirijo y desarrollo tiene que poder medirse, sin reducir el trabajo de nadie a un KPI. Basta con tener a golpe de vista el dato que nos diga si vamos bien encaminados o tenemos que corregir el rumbo. El dato es tan importante como la mercancía.</p>
+
+<p>La parte más importante y compleja de un proyecto es analizar el proceso con quien lo vive y diseñar una solución que supere sus expectativas. En el almacén, eso supuso revisar cada proceso manual y cada flujo de trabajo antes de darle forma al sistema de gestión.</p>
+
+<p>Conectar los sistemas es una parte fundamental de cualquier empresa. Un pedido o un cambio de precio debería pasar de un sistema a otro sin que nadie tenga que volver a teclearlo. Siempre intento desarrollar soluciones que requieran el mínimo mantenimiento posible y que no dependan de una persona concreta para funcionar.</p>
+
+<p>Soy un obseso de la seguridad y la privacidad. Me encargo de que los datos estén protegidos y de que cada persona tenga acceso únicamente a lo que necesita.</p>
+
+<p>También creo que hay que involucrar a los clientes en la evolución de la empresa y en cómo trabajan con nosotros. En 2022 fue un catálogo en papel con 2.678 códigos QR que permiten consultar el precio y el stock del momento, y ahora lo estoy llevando por completo al entorno digital.</p>
+
+<h2>Con qué trabajo</h2>
+
+<p>Me muevo con soltura en C# y Python, y uso PHP y JavaScript cuando hace falta. La inteligencia artificial forma parte de mi trabajo diario y ya la he incorporado a distintos procesos internos de la empresa.</p>
+
+<p>También trabajo con diseño gráfico y digital, infraestructura, redes y seguridad. Tener conocimientos en ámbitos tan distintos me permite dirigir y desarrollar proyectos de principio a fin, sin perder de vista cómo encaja cada pieza en el conjunto.</p>
+
+<h2>Contacto</h2>
+
+<p>Siempre estoy abierto a conocer nuevos proyectos, compartir ideas y colaborar con empresas que quieran mejorar su forma de trabajar a través de la tecnología.</p>
+
+      <h2>Contacto</h2>
+      <ul>
+        <li><a href="mailto:hola@alberto.com.es">hola@alberto.com.es</a></li>
+        <li><a href="https://www.linkedin.com/in/albertorodriguez/" target="_blank"
+            rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://blog.alberto.com.es/">Blog</a></li>
+      </ul>
 
       <h2>En medios</h2>
       <ul class="press">
         <li id="reportaje-logistica">
           <time datetime="2025-10-08">2025-10-08</time>
-          <a href="https://logistica.cdecomunicacion.es/automatizacion-y-robotica/156077/del-papel-al-dato-en-tiempo-real-la-transformacion-logistica-de-aghasa-turis" target="_blank" rel="noopener noreferrer">Del papel al dato en tiempo real</a>
+          <a href="https://logistica.cdecomunicacion.es/automatizacion-y-robotica/156077/del-papel-al-dato-en-tiempo-real-la-transformacion-logistica-de-aghasa-turis"
+            target="_blank" rel="noopener noreferrer">La transformación logística de Aghasa Turis</a>
           <span class="source">Cuadernos de Logística</span>
         </li>
         <li>
           <time datetime="2023-09-20">2023-09-20</time>
-          <a href="https://logistica.cdecomunicacion.es/noticias/eventos/134848/mesa-redonda-inteligencia-artificial" target="_blank" rel="noopener noreferrer">Mesa redonda sobre IA y analítica en logística</a>
+          <a href="https://logistica.cdecomunicacion.es/noticias/eventos/134848/mesa-redonda-inteligencia-artificial"
+            target="_blank" rel="noopener noreferrer">Mesa redonda sobre IA y analítica en logística</a>
           <span class="source">C de Comunicación</span>
         </li>
         <li id="publicacion-catalogo">
           <time datetime="2022-01-11">2022-01-11</time>
-          <a href="https://ferreteria-y-bricolaje.cdecomunicacion.es/productos/49355/aghasa-turis-catalogo-2022-qr" target="_blank" rel="noopener noreferrer">El catálogo con 2.678 códigos QR</a>
+          <a href="https://ferreteria-y-bricolaje.cdecomunicacion.es/productos/49355/aghasa-turis-catalogo-2022-qr"
+            target="_blank" rel="noopener noreferrer">El catálogo con 2.678 códigos QR</a>
           <span class="source">C de Comunicación</span>
         </li>
       </ul>
+    </main>
 
-      <h2>Contacto</h2>
-      <ul>
-        <li><a href="mailto:hola@alberto.com.es">hola@alberto.com.es</a></li>
-        <li><a href="https://blog.alberto.com.es/">Blog</a></li>
-        <li><a href="https://www.linkedin.com/in/albertorodriguez/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-      </ul>
+    <hr>
+    <p class="footer">Alberto Rodríguez del Pozo · Madrid</p>
+  </div>
+</body>
 
-      <hr>
-      <p class="footer">alberto.com.es · Madrid</p>
-    </div>
-  </body>
 </html>
