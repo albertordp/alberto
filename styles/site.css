@@ -2,12 +2,44 @@
   Capa mínima sobre hack.css: solo maquetación.
   Colores, letra, títulos, listas y citas son los de hack.css
   (y dark.css cuando el sistema está en modo oscuro).
+  La barra y el título son iguales que en la plantilla de
+  blog.alberto.com.es: si cambias algo aquí, cámbialo también allí.
 */
+
+.hack.dark {
+  color-scheme: dark;
+}
 
 .main {
   max-width: 52rem;
   padding-top: 3rem;
   padding-bottom: 3rem;
+}
+
+/* Barra común con blog.alberto.com.es */
+.site-nav {
+  margin: 0 0 1.75rem;
+  color: #999;
+}
+
+.hack .site-nav [aria-current],
+.hack .site-nav [aria-current]:hover {
+  color: inherit;
+  border-bottom: 0;
+  background: transparent;
+}
+
+/* Título: doble subrayado con borde en vez de la cadena ===== de hack.css,
+   igual que en el blog. Ocupa el ancho del título y no se parte. */
+.hack h1 {
+  display: block;
+  padding: 0 0 0.5rem;
+  overflow: visible;
+  border-bottom: 3px double currentColor;
+}
+
+.hack h1:after {
+  content: none;
 }
 
 .hack p,
@@ -16,6 +48,7 @@
 }
 
 .hack .tagline {
+  margin-top: 0.75rem;
   color: #999;
 }
 

@@ -5,21 +5,48 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Alberto Rodríguez del Pozo</title>
     <meta name="description" content="Hola, soy Alberto. Tecnología, sistemas y proyectos en AT, Madrid.">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="color-scheme" content="light dark">
+    <link rel="canonical" href="https://alberto.com.es/">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:site_name" content="alberto.com.es">
+    <meta property="og:url" content="https://alberto.com.es/">
+    <meta property="og:title" content="Alberto Rodríguez del Pozo">
+    <meta property="og:description" content="Hola, soy Alberto. Tecnología, sistemas y proyectos en AT, Madrid.">
+    <meta name="twitter:card" content="summary">
+
     <link rel="stylesheet" href="./styles/hack.css?v=0.8.1">
     <link rel="stylesheet" href="./styles/dark.css?v=0.8.1">
-    <link rel="stylesheet" href="./styles/site.css?v=20261119-3">
+    <link rel="stylesheet" href="./styles/site.css?v=20261124-2">
   </head>
   <body class="hack">
     <script>
       (function () {
-        var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
-        function apply() { document.body.classList.toggle('dark', !!(dark && dark.matches)); }
+        // Igual que la plantilla del blog: clase .dark, barras de desplazamiento
+        // y color de la barra del navegador según el modo del sistema.
+        var mq = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+        var meta = document.querySelector('meta[name="theme-color"]');
+        function apply() {
+          var dark = !!(mq && mq.matches);
+          document.body.classList.toggle('dark', dark);
+          document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+          if (meta) meta.setAttribute('content', dark ? '#000000' : '#ffffff');
+        }
         apply();
-        if (dark && dark.addEventListener) dark.addEventListener('change', apply);
+        if (mq && mq.addEventListener) mq.addEventListener('change', apply);
       })();
     </script>
 
     <div class="main container">
+      <nav class="site-nav" aria-label="Sitios">
+        <a href="https://alberto.com.es/" aria-current="page">alberto.com.es</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://blog.alberto.com.es/">blog</a>
+      </nav>
+
       <h1>Hola, soy Alberto.</h1>
       <p class="tagline">Encantado :)</p>
 
@@ -86,17 +113,17 @@
       <h2>En medios</h2>
       <ul class="press">
         <li id="reportaje-logistica">
-          <time datetime="2025-10-08">2025.10.08</time>
+          <time datetime="2025-10-08">2025-10-08</time>
           <a href="https://logistica.cdecomunicacion.es/automatizacion-y-robotica/156077/del-papel-al-dato-en-tiempo-real-la-transformacion-logistica-de-aghasa-turis" target="_blank" rel="noopener noreferrer">Del papel al dato en tiempo real</a>
           <span class="source">Cuadernos de Logística</span>
         </li>
         <li>
-          <time datetime="2023-09-20">2023.09.20</time>
+          <time datetime="2023-09-20">2023-09-20</time>
           <a href="https://logistica.cdecomunicacion.es/noticias/eventos/134848/mesa-redonda-inteligencia-artificial" target="_blank" rel="noopener noreferrer">Mesa redonda sobre IA y analítica en logística</a>
           <span class="source">C de Comunicación</span>
         </li>
         <li id="publicacion-catalogo">
-          <time datetime="2022-01-11">2022.01.11</time>
+          <time datetime="2022-01-11">2022-01-11</time>
           <a href="https://ferreteria-y-bricolaje.cdecomunicacion.es/productos/49355/aghasa-turis-catalogo-2022-qr" target="_blank" rel="noopener noreferrer">El catálogo con 2.678 códigos QR</a>
           <span class="source">C de Comunicación</span>
         </li>
@@ -105,6 +132,7 @@
       <h2>Contacto</h2>
       <ul>
         <li><a href="mailto:hola@alberto.com.es">hola@alberto.com.es</a></li>
+        <li><a href="https://blog.alberto.com.es/">Blog</a></li>
         <li><a href="https://www.linkedin.com/in/albertorodriguez/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
       </ul>
 
