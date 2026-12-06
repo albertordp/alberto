@@ -1,23 +1,49 @@
+.hack {
+  --bg: #fff;
+  --text: #333;
+  --strong: #000;
+  --muted: #6b6b6b;
+  --line: #ccc;
+  --link: #e0006e;
+  --code: #00838f;
+  background-color: var(--bg);
+  color: var(--text);
+}
 .hack.dark {
+  --bg: #000;
+  --text: #ccc;
+  --strong: #fff;
+  --muted: #999;
+  --line: #444;
+  --link: #ff2e88;
+  --code: #00bcd4;
   color-scheme: dark;
 }
+
+.hack a { color: var(--link); border-bottom-color: var(--link); }
+.hack a:hover { color: #fff; background-color: var(--link); }
+.hack h1 a, .hack h2 a, .hack h3 a, .hack h4 a, .hack h5 a, .hack h6 a { color: inherit; }
+.hack strong, .hack code, .hack table tbody td:first-child { color: var(--strong); }
+.hack code { font-weight: normal; }
+.hack pre { padding: 2rem; background-color: var(--bg); border: 1px solid var(--line); }
+.hack pre code { color: var(--code); }
+.hack table { color: inherit; }
+.hack table td, .hack table th { border-color: var(--line); line-height: inherit; }
+.hack table thead th { font-size: inherit; }
+
+html { font-size: 15px; }
+.hack blockquote, .hack code, .hack em, .hack strong { line-height: inherit; }
+.hack blockquote:after { line-height: 1.5rem; }
+.hack p, .hack ul, .hack ol, .hack blockquote { margin-top: 1.5rem; margin-bottom: 1.5rem; }
+
+.site-nav { margin: 0 0 1.75rem; color: var(--muted); }
+.hack .site-nav [aria-current],
+.hack .site-nav [aria-current]:hover { color: inherit; border-bottom: 0; background: transparent; }
 
 .main {
   max-width: 52rem;
   padding-top: 3rem;
   padding-bottom: 3rem;
-}
-
-.site-nav {
-  margin: 0 0 1.75rem;
-  color: #999;
-}
-
-.hack .site-nav [aria-current],
-.hack .site-nav [aria-current]:hover {
-  color: inherit;
-  border-bottom: 0;
-  background: transparent;
 }
 
 .hack h1 {
@@ -33,12 +59,12 @@
 
 .hack p,
 .hack blockquote {
-  max-width: 44rem;
+  max-width: 70ch;
 }
 
 .hack .tagline {
   margin-top: 0.75rem;
-  color: #999;
+  color: var(--muted);
 }
 
 .hack h2 {
@@ -48,13 +74,13 @@
 .press time {
   display: inline-block;
   min-width: 11ch;
-  color: #999;
+  color: var(--muted);
 }
 
 .press .source {
   display: block;
   padding-left: 12ch;
-  color: #999;
+  color: var(--muted);
 }
 
 .press li + li {
@@ -63,7 +89,7 @@
 
 .hack .footer {
   margin: 0;
-  color: #999;
+  color: var(--muted);
 }
 
 @media (max-width: 480px) {
