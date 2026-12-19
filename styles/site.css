@@ -31,7 +31,23 @@
 .hack table td, .hack table th { border-color: var(--line); line-height: inherit; }
 .hack table thead th { font-size: inherit; }
 
-html { font-size: 15px; }
+html { font-size: 14px; }
+
+body.hack,
+body.hack * {
+  font-family: Verdana, Tahoma, sans-serif;
+  -webkit-font-smoothing: none;            /* macOS (Safari, Chrome): sin suavizado */
+  -moz-osx-font-smoothing: grayscale;      /* Firefox macOS: no tiene "none"; es lo más cercano */
+  font-smooth: never;                      /* propuesta antigua; ningún navegador la aplica */
+  text-rendering: optimizeSpeed;           /* anula el geometricPrecision de hack.css */
+  font-kerning: none;
+  font-variant-ligatures: none;
+  font-feature-settings: "kern" 0, "liga" 0;
+  font-synthesis: none;                    /* sin negrita ni cursiva inventadas */
+  font-optical-sizing: none;
+  -webkit-text-size-adjust: none;          /* el móvil no reescala el texto */
+  text-size-adjust: none;
+}
 .hack blockquote, .hack code, .hack em, .hack strong { line-height: inherit; }
 .hack blockquote:after { line-height: 1.5rem; }
 .hack p, .hack ul, .hack ol, .hack blockquote { margin-top: 1.5rem; margin-bottom: 1.5rem; }
