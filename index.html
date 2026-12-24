@@ -39,48 +39,79 @@
   <link rel="stylesheet" href="./styles/hack.css?v=0.8.1">
   <link rel="stylesheet" href="./styles/dark.css?v=0.8.1">
   <link rel="stylesheet" href="./styles/site.css?v=20261220-2">
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "@id": "https://alberto.com.es/#person",
-  "url": "https://alberto.com.es/",
-  "name": "Alberto Rodríguez del Pozo",
-  "givenName": "Alberto",
-  "familyName": "Rodríguez del Pozo",
-  "image": "https://alberto.com.es/alberto.jpg",
-  "jobTitle": "Tecnólogo",
-  "description": "Ayudo a las empresas a simplificar su forma de trabajar y a decidir dónde tiene sentido invertir en tecnología.",
-  "knowsAbout": [
-    "Estrategia tecnológica",
-    "Dirección de equipos y proyectos tecnológicos",
-    "Análisis y mejora de procesos empresariales",
-    "Análisis de datos y toma de decisiones",
-    "Inteligencia artificial aplicada a la empresa",
-    "Desarrollo de software",
-    "Automatización de procesos",
-    "Integración de sistemas ERP y WMS",
-    "Administración de sistemas y redes",
-    "Python",
-    "PHP",
-    "PowerShell",
-    "SQL Server",
-    "Power BI"
-  ],
-  "workLocation": {
-    "@type": "Place",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Madrid",
-      "addressRegion": "Madrid",
-      "addressCountry": "ES"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://alberto.com.es/#website",
+      "url": "https://alberto.com.es/",
+      "name": "Alberto Rodríguez del Pozo",
+      "alternateName": "alberto.com.es",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://alberto.com.es/#person"
+      }
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://alberto.com.es/#profile",
+      "url": "https://alberto.com.es/",
+      "name": "Alberto Rodríguez del Pozo",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://alberto.com.es/#website"
+      },
+      "mainEntity": {
+        "@id": "https://alberto.com.es/#person"
+      },
+      "author": {
+        "@id": "https://alberto.com.es/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://alberto.com.es/#person",
+      "url": "https://alberto.com.es/",
+      "name": "Alberto Rodríguez del Pozo",
+      "givenName": "Alberto",
+      "familyName": "Rodríguez del Pozo",
+      "image": "https://alberto.com.es/alberto.jpg",
+      "jobTitle": "Tecnólogo",
+      "description": "Ayudo a las empresas a simplificar su forma de trabajar y a decidir dónde tiene sentido invertir en tecnología.",
+      "knowsAbout": [
+        "Estrategia tecnológica",
+        "Dirección de equipos y proyectos tecnológicos",
+        "Análisis y mejora de procesos empresariales",
+        "Análisis de datos y toma de decisiones",
+        "Inteligencia artificial aplicada a la empresa",
+        "Desarrollo de software",
+        "Automatización de procesos",
+        "Integración de sistemas ERP y WMS",
+        "Administración de sistemas y redes",
+        "Python",
+        "PHP",
+        "PowerShell",
+        "SQL Server",
+        "Power BI"
+      ],
+      "workLocation": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Madrid",
+          "addressRegion": "Madrid",
+          "addressCountry": "ES"
+        }
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/albertorodriguez/"
+      ]
     }
-  },
-  "sameAs": [
-    "https://www.linkedin.com/in/albertorodriguez/"
   ]
 }
-</script>
+  </script>
 </head>
 
 <body class="hack">
