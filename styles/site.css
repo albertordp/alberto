@@ -9,15 +9,17 @@
   background-color: var(--bg);
   color: var(--text);
 }
-.hack.dark {
-  --bg: #000;
-  --text: #ccc;
-  --strong: #fff;
-  --muted: #999;
-  --line: #444;
-  --link: #78A9FF;
-  --code: #00bcd4;
-  color-scheme: dark;
+@media (prefers-color-scheme: dark) {
+  .hack {
+    --bg: #000;
+    --text: #ccc;
+    --strong: #fff;
+    --muted: #999;
+    --line: #444;
+    --link: #78A9FF;
+    --code: #00bcd4;
+    color-scheme: dark;
+  }
 }
 
 .hack a { color: var(--link); border-bottom-color: var(--link); }
@@ -133,6 +135,19 @@ body.hack * {
 .press li + li {
   margin-top: 0.75rem;
 }
+
+.proyecto { display: flex; gap: 1rem; max-width: 70ch; margin-bottom: 1.6rem; }
+.proyecto > div { min-width: 0; }
+.proyecto .icono { width: 32px; height: 32px; margin-top: 5px; }
+.proyecto h3 { margin: 0; line-height: 21px; }
+.proyecto h3:before { content: none; }
+.proyecto h3 a { color: var(--link); }
+.proyecto .ficha, .proyecto .enlaces { font-size: 14px; color: var(--muted); }
+.proyecto .ficha { line-height: 21px; }
+.proyecto .ficha time { margin-left: 1ch; white-space: nowrap; }
+.proyecto p { margin-bottom: 0.6rem; }
+.proyecto div > :last-child { margin-bottom: 0; }
+.hack .contacto { margin-top: 2rem; }
 
 .hack .footer {
   margin: 0;

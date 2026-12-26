@@ -15,6 +15,8 @@
   <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 
   <link rel="canonical" href="https://alberto.com.es/proyectos/">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
@@ -33,37 +35,7 @@
   <!-- Estilos -->
   <link rel="stylesheet" href="../styles/hack.css?v=0.8.1">
   <link rel="stylesheet" href="../styles/dark.css?v=0.8.1">
-  <link rel="stylesheet" href="../styles/site.css?v=20261220-2">
-  <style>
-    /* Modo oscuro sin JavaScript: los mismos valores que .hack.dark en site.css */
-    @media (prefers-color-scheme: dark) {
-      .hack {
-        --bg: #000;
-        --text: #ccc;
-        --strong: #fff;
-        --muted: #999;
-        --line: #444;
-        --link: #78A9FF;
-        --code: #00bcd4;
-        color-scheme: dark;
-      }
-    }
-
-    /* El icono mide lo mismo que las dos líneas que tiene al lado:
-       de la altura de las mayúsculas del nombre a la línea base del dominio. */
-    .proyecto { display: flex; gap: 1rem; max-width: 70ch; margin-bottom: 1.6rem; }
-    .proyecto > div { min-width: 0; }
-    .proyecto .icono { width: 32px; height: 32px; margin-top: 5px; }
-    .proyecto h3 { margin: 0; line-height: 21px; }
-    .proyecto h3:before { content: none; }
-    .proyecto h3 a { color: var(--link); }
-    .proyecto .ficha, .proyecto .enlaces { font-size: 14px; color: var(--muted); }
-    .proyecto .ficha { line-height: 21px; }
-    .proyecto .ficha time { margin-left: 1ch; white-space: nowrap; }
-    .proyecto p { margin-bottom: 0.6rem; }
-    .proyecto div > :last-child { margin-bottom: 0; }
-    .hack .contacto { margin-top: 2rem; }
-  </style>
+  <link rel="stylesheet" href="../styles/site.css?v=20261227-1">
 </head>
 
 <body class="hack">
@@ -83,11 +55,6 @@
         porque me apetece hacerla. Aquí puedes encontrar algunas de ellas.</p>
 
       <!--
-        Para añadir un proyecto, copia este bloque al principio de su año.
-        El icono, la fecha y los enlaces son opcionales: si no hay datos, se borran.
-        Para empezar un año, crea encima otra <section> como la de 2026 y cambia el año
-        en aria-labelledby, en id y en el texto del <h2>.
-
         <article class="proyecto">
           <img class="icono" src="img/nombre-icono.png" width="32" height="32" alt="">
           <div>
