@@ -1,4 +1,15 @@
 <!DOCTYPE html>
+<!--
+
+      o o O
+     ___ _][__   _________   _________
+    |[_]|     |_|[] [] []|_|[] [] []|
+    `-oo----oo-' `oo---oo'  `oo---oo'
+   =======================================
+
+   Hola, curioso. Yo también miro siempre el código fuente.
+
+-->
 <html lang="es">
 
 <head>
@@ -33,72 +44,59 @@
   <meta name="twitter:card" content="summary">
 
   <!-- Estilos -->
-  <link rel="stylesheet" href="../styles/hack.css?v=0.8.1">
-  <link rel="stylesheet" href="../styles/dark.css?v=0.8.1">
-  <link rel="stylesheet" href="../styles/site.css?v=20261227-1">
+  <link rel="stylesheet" href="../styles/principal.css?v=7">
 </head>
 
-<body class="hack">
-  <div class="main container">
-    <nav class="site-nav" aria-label="Sitios">
-      <a href="https://alberto.com.es/">alberto.com.es</a>
-      <span aria-hidden="true">/</span>
-      <a href="https://blog.alberto.com.es/">blog</a>
-      <span aria-hidden="true">/</span>
-      <a href="https://alberto.com.es/proyectos/" aria-current="page">proyectos</a>
-    </nav>
+<body>
+  <div class="hoja">
+    <header class="cabecera">
+      <a class="sitio" href="https://alberto.com.es/">alberto.com.es</a>
+      <nav aria-label="Sitios">
+        <a href="https://blog.alberto.com.es/">blog</a>
+        <a href="https://alberto.com.es/proyectos/" aria-current="page">proyectos</a>
+      </nav>
+    </header>
 
     <main>
-      <h1>Proyectos personales</h1>
+      <section>
+        <h1>Proyectos personales</h1>
 
-      <p>De vez en cuando me da por desarrollar alguna herramienta para resolver un problema que tengo o, simplemente,
+      <p class="mas">De vez en cuando me da por desarrollar alguna herramienta para resolver un problema que tengo o, simplemente,
         porque me apetece hacerla. Aquí puedes encontrar algunas de ellas.</p>
+      </section>
 
-      <!--
+      <section aria-label="Proyectos">
         <article class="proyecto">
-          <img class="icono" src="img/nombre-icono.png" width="32" height="32" alt="">
+          <img src="img/xlscode-icono.png" width="48" height="48" alt="">
           <div>
-            <h3><a href="https://">Nombre</a></h3>
-            <p class="ficha">dominio.com <time datetime="AAAA-MM-DD">DD-MM-AAAA</time></p>
-            <p>Descripción.</p>
-            <p class="enlaces">En el blog: <a href="https://">Título del artículo</a></p>
-            <p class="enlaces"><a href="https://">Código fuente</a></p>
-          </div>
-        </article>
-      -->
-      <section aria-labelledby="2026">
-        <h2 id="2026">2026</h2>
-
-        <article class="proyecto">
-          <img class="icono" src="img/xlscode-icono.png" width="32" height="32" alt="">
-          <div>
-            <h3><a href="https://xlscode.com/es/">XLSCODE</a></h3>
-            <p class="ficha">xlscode.com</p>
-            <p>Generar un código QR es fácil. ¿Y si necesitas 3.000?</p>
+            <div class="titulo"><h3><a href="https://xlscode.com/es/">XLSCODE</a></h3> <time>2026</time></div>
+            <p class="nota">xlscode.com</p>
+            <p>Generar un código QR o de barras es fácil. Generar 3.000 también.</p>
             <p>Una pequeña herramienta para generar códigos QR y códigos de barras a partir de un Excel, sin que el archivo
               salga de tu ordenador.</p>
-            <p class="enlaces">En el blog: <a
+            <p class="nota">En el blog: <a
                 href="https://blog.alberto.com.es/2026/12/xlsqr-generar-codigos-qr-desde-excel.html">He
                 tenido que cambiarle el nombre a una web que acababa de publicar</a></p>
           </div>
         </article>
-
         <article class="proyecto">
-          <img class="icono" src="img/clima-icono.png" width="32" height="32" alt="">
+          <img src="img/clima-icono.png" width="48" height="48" alt="">
           <div>
-            <h3><a href="https://clima.org.es/">Clima</a></h3>
-            <p class="ficha">clima.org.es</p>
+            <div class="titulo"><h3><a href="https://clima.org.es/">Clima</a></h3> <time>2026</time></div>
+            <p class="nota">clima.org.es</p>
             <p>¿Quién dijo que la previsión del tiempo tenía que ser fea?</p>
+            <p>Quería poder consultar el tiempo de un vistazo y acabé haciendo mi propia aplicación meteorológica.</p>
           </div>
         </article>
       </section>
 
-      <p class="contacto">Si utilizas alguno de estos proyectos, <a href="mailto:hola@alberto.com.es">me encantará saber
+      <p>Si utilizas alguno de estos proyectos, <a href="mailto:hola@alberto.com.es">me encantará saber
           para qué</a>.</p>
     </main>
 
-    <hr>
-    <p class="footer">Alberto Rodríguez del Pozo - Madrid</p>
+    <footer>
+      <p>Alberto Rodríguez del Pozo - Madrid</p>
+    </footer>
   </div>
 </body>
 
