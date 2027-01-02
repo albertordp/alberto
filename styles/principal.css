@@ -1,7 +1,7 @@
 :root {
   color-scheme: light dark;
   --papel: #fff;
-  --tinta: #1a1a1a;
+  --tinta: #333;
   --fuerte: #000;
   --suave: #5c5c5c;
   --enlace: #0f62fe;
@@ -9,7 +9,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --papel: #000;
-    --tinta: #d6d6d6;
+    --tinta: #ccc;
     --fuerte: #fff;
     --suave: #a3a3a3;
     --enlace: #78a9ff;
